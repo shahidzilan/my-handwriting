@@ -27,3 +27,7 @@ Size, line spacing, margins and ink colour are the constants at the top of `writ
 ## Please use it fairly
 
 Good for notes, cards, posters, mock-ups and videos. Don't use it for signatures, to pretend I wrote something, or to hand in work that has to be handwritten.
+
+## Licence
+
+[MIT](LICENSE)
