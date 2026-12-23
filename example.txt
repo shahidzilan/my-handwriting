@@ -1,0 +1,7 @@
+Hello! This page was written by a computer, but every letter is cut from a photo of my real handwriting.
+
+I wrote the alphabet a few times, so each letter has more than one version. The program picks a different one each time, then bends and turns it a little, so two words never look exactly the same.
+
+It also knows numbers (0 1 2 3 4 5 6 7 8 9) and signs like + - = / % < > [ ] ? ! ; :
+
+Put your own text in a file, run one command and you will get a PDF.
